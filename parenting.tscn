@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dpyefhs2kjj3e"]
+
+[ext_resource type="Texture2D" uid="uid://dlk2pkij3ggss" path="res://Sprites/Player.png" id="1_447uq"]
+[ext_resource type="Texture2D" uid="uid://btdfcygahl7rh" path="res://Sprites/Coin.png" id="2_42gd5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_q8i8m"]
+size = Vector2(66, 92)
+
+[node name="Main" type="Node2D" unique_id=231642270]
+
+[node name="Player" type="Sprite2D" parent="." unique_id=1056896737]
+position = Vector2(536, 301)
+texture = ExtResource("1_447uq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1703076409]
+shape = SubResource("RectangleShape2D_q8i8m")
+
+[node name="Coin" type="Sprite2D" parent="Player" unique_id=431458439]
+position = Vector2(40, 24)
+texture = ExtResource("2_42gd5")

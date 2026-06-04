@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bslv8j2m7vcma"]
+
+[ext_resource type="Texture2D" uid="uid://dlk2pkij3ggss" path="res://Sprites/Player.png" id="1_tup35"]
+
+[resource]
+depth_draw_mode = 1
+albedo_texture = ExtResource("1_tup35")
+metallic = 0.76
+roughness = 0.28

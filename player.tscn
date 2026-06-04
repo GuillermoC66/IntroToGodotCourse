@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c74mw1nl5d0gp"]
+
+[ext_resource type="Texture2D" uid="uid://dyx37obm5bff6" path="res://Sprites/2024-11-13.png" id="1_4flbx"]
+
+[node name="Player" type="Sprite2D" unique_id=1588198118]
+scale = Vector2(0.9871146, 1)
+texture = ExtResource("1_4flbx")

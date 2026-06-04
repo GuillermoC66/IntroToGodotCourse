@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://cjxd8gwqpu01h"]
+
+[ext_resource type="Script" uid="uid://dh4d6nu66auye" path="res://player.gd" id="1_bu4gg"]
+[ext_resource type="Texture2D" uid="uid://dyx37obm5bff6" path="res://Sprites/2024-11-13.png" id="2_h5pdk"]
+[ext_resource type="PackedScene" uid="uid://cpty6rmkxrxiw" path="res://CollectableCoin.tscn" id="3_h5pdk"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_klbhd"]
+size = Vector2(60, 56)
+
+[node name="Main" type="Node2D" unique_id=1688498258]
+
+[node name="Player" type="CharacterBody2D" parent="." unique_id=1785592677]
+script = ExtResource("1_bu4gg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player" unique_id=1761230933]
+position = Vector2(1, -2)
+shape = SubResource("RectangleShape2D_klbhd")
+
+[node name="Sprite" type="Sprite2D" parent="Player" unique_id=855041261]
+texture = ExtResource("2_h5pdk")
+
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=415496372]
+zoom = Vector2(1.2, 1.2)
+
+[node name="Coin" parent="." unique_id=1063112868 instance=ExtResource("3_h5pdk")]
+position = Vector2(126, 40)
+
+[node name="Coin2" parent="." unique_id=1441508140 instance=ExtResource("3_h5pdk")]
+position = Vector2(114, 222)
+
+[node name="Coin3" parent="." unique_id=4714190 instance=ExtResource("3_h5pdk")]
+position = Vector2(241, 136)
+
+[node name="Coin4" parent="." unique_id=1796710448 instance=ExtResource("3_h5pdk")]
+position = Vector2(258, -83)
+
+[node name="Coin5" parent="." unique_id=1000846709 instance=ExtResource("3_h5pdk")]
+position = Vector2(-156, -202)
+
+[node name="Coin6" parent="." unique_id=1555209760 instance=ExtResource("3_h5pdk")]
+position = Vector2(-282, 129)
+
+[node name="Coin7" parent="." unique_id=1394701273 instance=ExtResource("3_h5pdk")]
+position = Vector2(-402, -113)
+
+[node name="Coin8" parent="." unique_id=1930689172 instance=ExtResource("3_h5pdk")]
+position = Vector2(-107, 165)

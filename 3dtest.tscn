@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://yuwkr0y7sbp2"]
+
+[ext_resource type="Material" uid="uid://dq34tt8smvc34" path="res://Materiales/Tercer.tres" id="1_uffpt"]
+[ext_resource type="Material" uid="uid://ck01ty1hcayhk" path="res://Materiales/Segundo.tres" id="2_ec3hn"]
+[ext_resource type="Material" uid="uid://bslv8j2m7vcma" path="res://Materiales/Primer material.tres" id="3_6kvxp"]
+[ext_resource type="Material" uid="uid://cmjocbe36xbi0" path="res://Materiales/Cuart.tres" id="4_ax0ki"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_n7bok"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_6hw5f"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_81skn"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_pfmtu"]
+
+[node name="Node3D" type="Node3D" unique_id=689025012]
+transform = Transform3D(0.99910593, 0, -0.042276725, 0, 1, 0, 0.042276725, 0, 0.99910593, 0, 0, 0)
+
+[node name="Pie" type="MeshInstance3D" parent="." unique_id=843782342]
+transform = Transform3D(1, 0, 0, 0, 1.0052495, 0, 0, 0, 1, 0, 0, 0)
+material_override = ExtResource("1_uffpt")
+mesh = SubResource("SphereMesh_n7bok")
+
+[node name="torso" type="MeshInstance3D" parent="Pie" unique_id=213774079]
+transform = Transform3D(0.8300001, 0, -3.7252903e-09, 0, 0.83, 0, 3.7252903e-09, 0, 0.8300001, 0, 0.73930204, 0)
+material_override = ExtResource("2_ec3hn")
+mesh = SubResource("SphereMesh_n7bok")
+
+[node name="cabez" type="MeshInstance3D" parent="Pie/torso" unique_id=1463371697]
+transform = Transform3D(0.060050905, 0, 0.8278248, 0, 0.83, 0, -0.8278248, 0, 0.060050905, 0, 0.73930204, 0)
+material_override = ExtResource("3_6kvxp")
+mesh = SubResource("SphereMesh_n7bok")
+
+[node name="gorra" type="MeshInstance3D" parent="Pie/torso/cabez" unique_id=2123963488]
+transform = Transform3D(0.92024446, 0, 7.450581e-09, 0, 0.97738785, 0, -1.1175871e-08, 0, 0.8578348, 0.019340897, 0.75723565, -5.820766e-11)
+material_override = ExtResource("4_ax0ki")
+mesh = SubResource("BoxMesh_6hw5f")
+
+[node name="brazo" type="MeshInstance3D" parent="Pie/torso" unique_id=589001915]
+transform = Transform3D(0.29160163, 3.7252903e-09, -5.551115e-17, 0, -3.6601705e-08, -0.253986, -9.313226e-10, 0.83734936, -1.1102079e-08, 0, 0.1926595, 5.5774616e-09)
+material_override = ExtResource("1_uffpt")
+mesh = SubResource("CylinderMesh_81skn")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=545233906]
+transform = Transform3D(0.83, 0, 0, 0, 0.83, 0, 0, 0, 0.83, 0, 0.73930204, 0)
+material_override = ExtResource("2_ec3hn")
+mesh = SubResource("SphereMesh_n7bok")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1427825525]
+transform = Transform3D(0.996668, -0.052131772, -0.06273417, 0.021260295, -0.576491, 0.8168268, -0.07874833, -0.81543887, -0.5734618, -0.09588488, 7.5169873, -2.2749102)
+visible = false
+light_color = Color(0.854377, 0.8545396, 0.72102827, 1)
+light_energy = 1.409
+shadow_enabled = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1825477550]
+transform = Transform3D(5.1107473, 0, -1.4901161e-08, 0, 1, 0, 0, 0, 3.4573998, 0, -0.38526487, 0)
+mesh = SubResource("PlaneMesh_pfmtu")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=8778190]
+transform = Transform3D(1.0000001, 3.7252903e-09, -5.820766e-11, 0, 0.012426371, 0.9999228, 3.7252903e-09, -0.999923, 0.012426372, -1.4396921, 4.839924, 0.049924966)
+light_color = Color(0.9764113, 0.024907278, 0.734682, 1)
+light_energy = 3.488
+shadow_enabled = true
+spot_range = 5.4675674
+spot_attenuation = -2.11
+spot_angle = 19.86
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=33834903]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.439692, 2.393495, 0.019522393)
+visible = false
+light_color = Color(0.84346634, 0, 0.10347045, 1)
+light_energy = 10.632
+shadow_enabled = true
+omni_range = 4.245143

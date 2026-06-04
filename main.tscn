@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://bntu46kgcobk6"]
+
+[ext_resource type="PackedScene" uid="uid://c74mw1nl5d0gp" path="res://player.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://c7ylgmr7konnl" path="res://coin.tscn" id="2_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=221458310]
+
+[node name="Player" parent="." unique_id=1588198118 instance=ExtResource("1_0xm2m")]
+position = Vector2(285, 173.94934)
+scale = Vector2(2, 2)
+
+[node name="Player7" parent="." unique_id=1606233995 instance=ExtResource("1_0xm2m")]
+position = Vector2(196.00002, 79.94934)
+rotation = -0.90165764
+scale = Vector2(-1, 1)
+
+[node name="Player2" parent="." unique_id=1340989323 instance=ExtResource("1_0xm2m")]
+position = Vector2(171, 178)
+scale = Vector2(-1, 1)
+
+[node name="Player3" parent="." unique_id=1225279572 instance=ExtResource("1_0xm2m")]
+position = Vector2(205, 257.94934)
+rotation = -2.60291
+scale = Vector2(-1, 1)
+
+[node name="Player4" parent="." unique_id=484861444 instance=ExtResource("1_0xm2m")]
+position = Vector2(371.99997, 262.94934)
+rotation = 2.2997582
+
+[node name="Player5" parent="." unique_id=1643250119 instance=ExtResource("1_0xm2m")]
+position = Vector2(390, 176.94933)
+
+[node name="Player6" parent="." unique_id=182954448 instance=ExtResource("1_0xm2m")]
+position = Vector2(365.00003, 85.949326)
+rotation = 0.29550347
+
+[node name="Coin" parent="." unique_id=1539708350 instance=ExtResource("2_h2yge")]
+position = Vector2(371, 461)
+
+[node name="Coin2" parent="." unique_id=1976264620 instance=ExtResource("2_h2yge")]
+position = Vector2(524, 467)
+
+[node name="Coin3" parent="." unique_id=1844499547 instance=ExtResource("2_h2yge")]
+position = Vector2(444, 464)
